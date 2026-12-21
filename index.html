@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lovday Cafe &amp; Fast Food | Order Direct — Zinger Burgers, Sandwiches &amp; Shakes</title>
+  <meta
+    name="description"
+    content="Order directly from Lovday Cafe & Fast Food, Ahmedabad. Crispy Zinger Chicken Burgers, 3-Layer Sandwiches, Loaded Fries, Pizzas, Cold Coffee & Waffles. Open daily 11 AM – 1 AM. Call or WhatsApp 077658 74433."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Promo Top Bar -->
+  <div class="promo-bar">
+    🔥 <strong>Direct Website Offer:</strong> Save up to 20% vs delivery apps — Order directly on WhatsApp <strong>077658 74433</strong> • Open 11:00 AM – 1:00 AM
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Lovday Cafe & Fast Food Home">
+        <span class="brand-mark">LC</span>
+        <span class="brand-text">
+          <span class="brand-name">Lovday Cafe</span>
+          <span class="brand-sub">&amp; Fast Food • Ahmedabad</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#menu">Menu</a>
+        <a href="#combos">Combos</a>
+        <a href="#reserve">Book Table</a>
+        <a href="#outlets">Outlets</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#qr" class="mobile-qr-link" id="mobileQrLink">Digital QR Menu</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-secondary btn-sm" id="openQrBtn" type="button">QR Menu</button>
+        <a class="btn btn-secondary btn-sm header-call-btn" href="tel:+917765874433">Call 077658 74433</a>
+        <button class="cart-btn" id="openCartBtn" type="button" aria-label="Open order cart">
+          <span>Bag</span>
+          <span class="cart-badge" id="headerCartCount">0</span>
+        </button>
+        <button class="mobile-menu-toggle" id="mobileMenuBtn" type="button" aria-label="Toggle navigation">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            Open Now • 11:00 AM – 1:00 AM Daily
+          </div>
+          <h1>
+            Crispy Zingers, <span class="highlight">Loaded Cheese</span> &amp; Late-Night Cafe Vibes.
+          </h1>
+          <p class="hero-lead">
+            Ahmedabad's favourite hangout for fiery Chicken Zinger Burgers, 3-Layer Club Sandwiches,
+            Cheesy Popcorn Bowls, Thick Shakes &amp; Belgian Waffles. Order direct with zero middleman fees.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn-primary">Explore &amp; Order Now ↓</a>
+            <a
+              href="https://wa.me/917765874433?text=Hi%20Lovday%20Cafe!%20I%20would%20like%20to%20place%20a%20fast%20food%20order."
+              target="_blank"
+              rel="noopener"
+              class="btn btn-whatsapp"
+            >
+              WhatsApp Order • 077658 74433
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>4.5 ★</strong>
+              <span>Local Foodie Favorite</span>
+            </div>
+            <div class="stat-item">
+              <strong>15–20 Min</strong>
+              <span>Fresh Kitchen Dispatch</span>
+            </div>
+            <div class="stat-item">
+              <strong>₹400</strong>
+              <span>Avg. Meal for Two</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-cafe.jpg"
+              alt="Crispy Zinger chicken burger, loaded peri-peri cheese fries and iced cold coffee at Lovday Cafe"
+            />
+            <div class="hero-floating-card">
+              <div class="floating-meta">
+                <small>Chef's #1 Bestseller</small>
+                <strong>Classic Zinger + Loaded Fries</strong>
+              </div>
+              <button class="btn btn-primary btn-sm" id="heroQuickAddBtn" type="button">+ Add Combo ₹349</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Value Highlights -->
+    <section class="highlights">
+      <div class="container highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-icon">⚡</div>
+          <div>
+            <h3>Direct WhatsApp Ordering</h3>
+            <p>Instant order ticket sent straight to kitchen at 077658 74433.</p>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🧀</div>
+          <div>
+            <h3>100% Fresh &amp; Crispy</h3>
+            <p>Prepared hot to order — never pre-packed or sitting in warmers.</p>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🌙</div>
+          <div>
+            <h3>Open Till 1:00 AM</h3>
+            <p>Late-night burgers, loaded bowls &amp; cold coffee cravings sorted.</p>
+          </div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">💸</div>
+          <div>
+            <h3>Zero App Markups</h3>
+            <p>Best menu prices on direct delivery, takeaway &amp; dine-in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Showcase + Interactive Menu -->
+    <section class="section section-alt" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Fresh From The Kitchen</span>
+            <h2 class="section-title">Signature Cravings &amp; Full Menu</h2>
+          </div>
+          <p class="section-desc">
+            Tap items to build your bag, choose Delivery, Takeaway or Dine-In, and send your order straight to our WhatsApp counter.
+          </p>
+        </div>
+
+        <!-- Photo Trio -->
+        <div class="showcase-grid">
+          <div class="showcase-card" data-jump-cat="burgers">
+            <img src="assets/burger-special.jpg" alt="Double Cheesy Crispy Chicken Burger and fries" />
+            <div class="showcase-overlay">
+              <span>Crispy &amp; Melted</span>
+              <h3>Zinger &amp; Double Cheese Burgers</h3>
+              <p>Golden crispy fillets, cheddar drip &amp; signature thousand island.</p>
+            </div>
+          </div>
+          <div class="showcase-card" data-jump-cat="sandwiches">
+            <img src="assets/sandwich-pizza.jpg" alt="3-Layer Chicken Tikka Club Sandwich and Loaded Pizza" />
+            <div class="showcase-overlay">
+              <span>Grilled &amp; Loaded</span>
+              <h3>3-Layer Sandwiches &amp; Pizzas</h3>
+              <p>Smoky chicken tikka clubs, peri-peri grill &amp; stretchy mozzarella.</p>
+            </div>
+          </div>
+          <div class="showcase-card" data-jump-cat="beverages">
+            <img src="assets/drinks-waffle.jpg" alt="Thick Cold Coffee Frappe, Oreo Shake and Belgian Waffle" />
+            <div class="showcase-overlay">
+              <span>Chill &amp; Sweet</span>
+              <h3>Thick Shakes, Coffee &amp; Waffles</h3>
+              <p>Cold coffee frappes, Oreo thick shakes &amp; warm chocolate waffles.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Filter Controls -->
+        <div class="menu-controls">
+          <div class="category-tabs" id="categoryTabs">
+            <button class="tab-btn active" data-category="all" type="button">All Items</button>
+            <button class="tab-btn" data-category="burgers" type="button">Burgers</button>
+            <button class="tab-btn" data-category="sandwiches" type="button">Sandwiches</button>
+            <button class="tab-btn" data-category="sides" type="button">Pizza &amp; Bowls</button>
+            <button class="tab-btn" data-category="beverages" type="button">Shakes &amp; Waffles</button>
+          </div>
+
+          <div class="menu-filters-right">
+            <div class="diet-pills" id="dietPills">
+              <button class="diet-pill active" data-diet="all" type="button">All</button>
+              <button class="diet-pill" data-diet="nonveg" type="button">Non-Veg</button>
+              <button class="diet-pill" data-diet="veg" type="button">Veg</button>
+            </div>
+            <div class="search-box">
+              <span>🔍</span>
+              <input type="search" id="menuSearch" placeholder="Search burger, fries..." aria-label="Search menu items" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Items Container -->
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- Value Combos + Table Reservation -->
+    <section class="section" id="combos">
+      <div class="container booking-grid">
+        <!-- Combo Deals -->
+        <div class="panel-card">
+          <span class="section-kicker">Squad &amp; Late-Night Deals</span>
+          <h2 class="section-title">Value Combos</h2>
+          <p class="section-desc" style="margin-top: 8px;">
+            Curated meals for solo cravings, date nights &amp; friend hangouts. One-tap add to bag.
+          </p>
+
+          <div class="combo-list" id="comboList"></div>
+        </div>
+
+        <!-- Table Booking & Party Inquiry -->
+        <div class="panel-card" id="reserve">
+          <span class="section-kicker">Dine-In &amp; Group Hangouts</span>
+          <h2 class="section-title">Reserve a Table / Party</h2>
+          <p class="section-desc" style="margin-top: 8px;">
+            Planning a birthday treat or late-night meetup? Book your table instantly via WhatsApp.
+          </p>
+
+          <form id="reservationForm" class="form-grid">
+            <div class="form-field">
+              <label for="resName">Your Name</label>
+              <input type="text" id="resName" placeholder="e.g. Aarav / Zaid" required />
+            </div>
+            <div class="form-field">
+              <label for="resPhone">Mobile Number</label>
+              <input type="tel" id="resPhone" placeholder="10-digit mobile" required />
+            </div>
+            <div class="form-field">
+              <label for="resBranch">Preferred Outlet</label>
+              <select id="resBranch">
+                <option value="Juhapura / Sarkhej (TP 85 Road)">Juhapura / Sarkhej (TP 85 Road)</option>
+                <option value="Prahlad Nagar / Makarba">Prahlad Nagar / Makarba</option>
+                <option value="Maninagar">Maninagar</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="resGuests">Guests</label>
+              <select id="resGuests">
+                <option value="2 Guests">2 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="6 Guests">6 Guests</option>
+                <option value="8–12 Guests (Group / Birthday)">8–12 Guests (Group / Birthday)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" required />
+            </div>
+            <div class="form-field">
+              <label for="resTime">Time Slot</label>
+              <select id="resTime">
+                <option value="1:00 PM (Lunch)">1:00 PM (Lunch)</option>
+                <option value="5:30 PM (Evening Cafe)">5:30 PM (Evening Cafe)</option>
+                <option value="8:30 PM (Dinner)" selected>8:30 PM (Dinner)</option>
+                <option value="10:30 PM (Late Night)">10:30 PM (Late Night)</option>
+                <option value="11:45 PM (Midnight Craving)">11:45 PM (Midnight Craving)</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label for="resNote">Special Request (Optional)</label>
+              <input type="text" id="resNote" placeholder="Corner booth, birthday cake setup, extra spicy..." />
+            </div>
+            <div class="form-field full">
+              <button type="submit" class="btn btn-whatsapp" style="width: 100%; padding: 13px 20px;">
+                Confirm Table on WhatsApp →
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Outlets & Location -->
+    <section class="section section-alt" id="outlets">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Visit Us Across Ahmedabad</span>
+            <h2 class="section-title">Our Cafe Outlets &amp; Hours</h2>
+          </div>
+          <p class="section-desc">
+            Dine-in, quick self-pickup, or direct doorstep delivery. Call or WhatsApp <strong>077658 74433</strong>.
+          </p>
+        </div>
+
+        <div class="outlets-grid">
+          <article class="outlet-card">
+            <div>
+              <span class="outlet-badge">Flagship • Dine-In &amp; Delivery</span>
+              <h3 style="margin-top: 12px;">Juhapura / Sarkhej Outlet</h3>
+              <p style="margin-top: 6px;">TP 85 Road, Near Arshad Park 3, Sarkhej-Juhapura, Ahmedabad, Gujarat</p>
+            </div>
+            <div class="outlet-meta">
+              <span>🕒 Open Daily: 11:00 AM – 1:00 AM</span>
+              <span>📞 Direct Order: 077658 74433</span>
+            </div>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="https://www.google.com/maps/search/?api=1&query=Lov+Day+Cafe+Juhapura+Ahmedabad"
+              target="_blank"
+              rel="noopener"
+            >
+              Open in Google Maps ↗
+            </a>
+          </article>
+
+          <article class="outlet-card">
+            <div>
+              <span class="outlet-badge">Late Night Hub</span>
+              <h3 style="margin-top: 12px;">Prahlad Nagar / Makarba</h3>
+              <p style="margin-top: 6px;">Prahlad Nagar – Makarba Road, Near Corporate Hub, Ahmedabad, Gujarat</p>
+            </div>
+            <div class="outlet-meta">
+              <span>🕒 Open Daily: 11:00 AM – 1:00 AM</span>
+              <span>📞 Direct Order: 077658 74433</span>
+            </div>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="https://www.google.com/maps/search/?api=1&query=Lov+Day+Cafe+Prahlad+Nagar+Ahmedabad"
+              target="_blank"
+              rel="noopener"
+            >
+              Open in Google Maps ↗
+            </a>
+          </article>
+
+          <article class="outlet-card">
+            <div>
+              <span class="outlet-badge">East Ahmedabad</span>
+              <h3 style="margin-top: 12px;">Maninagar Express</h3>
+              <p style="margin-top: 6px;">Maninagar Cross Road Zone, East Ahmedabad, Gujarat</p>
+            </div>
+            <div class="outlet-meta">
+              <span>🕒 Open Daily: 11:00 AM – 1:00 AM</span>
+              <span>📞 Direct Order: 077658 74433</span>
+            </div>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="https://www.google.com/maps/search/?api=1&query=Lov+Day+Cafe+Maninagar+Ahmedabad"
+              target="_blank"
+              rel="noopener"
+            >
+              Open in Google Maps ↗
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">What Ahmedabad Says</span>
+            <h2 class="section-title">Loved By Regulars</h2>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The Classic Zinger Chicken Burger and Chicken Popcorn Cheesy Bowl hit different at 12 AM! Super crispy and generous cheese."</p>
+            <span class="reviewer">— Rehan S. • Juhapura</span>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Love Day 3-Layer Special Sandwich + Cold Coffee Frappe is our weekend ritual. Ordering directly on WhatsApp is way cheaper and faster."</p>
+            <span class="reviewer">— Priya M. • Prahlad Nagar</span>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Great pocket-friendly pricing for college groups, super fast service, and their Double Cheesy Burger + Belgian Waffle combo is unbeatable."</p>
+            <span class="reviewer">— Faizan K. • Vejalpur</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#top" class="brand" style="margin-bottom: 12px;">
+            <span class="brand-mark">LC</span>
+            <span class="brand-text">
+              <span class="brand-name">Lovday Cafe</span>
+              <span class="brand-sub">&amp; Fast Food • Ahmedabad</span>
+            </span>
+          </a>
+          <p>
+            Crispy Zingers, 3-Layer Sandwiches, Loaded Fries, Thick Shakes &amp; Belgian Waffles — served fresh every day from 11:00 AM to 1:00 AM.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#menu">Digital Menu</a>
+          <a href="#combos">Value Combos</a>
+          <a href="#reserve">Book a Table</a>
+          <a href="#outlets">Outlets &amp; Directions</a>
+        </div>
+        <div class="footer-col">
+          <h4>Direct Order Desk</h4>
+          <a href="tel:+917765874433">📞 Call: 077658 74433</a>
+          <a href="https://wa.me/917765874433" target="_blank" rel="noopener">💬 WhatsApp: +91 77658 74433</a>
+          <p>🕒 Mon – Sun: 11:00 AM – 1:00 AM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearNow"></span> Lovday Cafe &amp; Fast Food, Ahmedabad. All rights reserved.</span>
+        <span>Zero-Commission Direct Ordering Experience</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom Cart Bar -->
+  <div class="floating-cart-bar" id="floatingCartBar" aria-live="polite">
+    <div class="floating-cart-info">
+      <strong id="floatingCartSummary">0 items • ₹0</strong>
+      <span>Direct Price • Zero App Commission</span>
+    </div>
+    <button class="btn btn-primary btn-sm" id="floatingOpenCartBtn" type="button">
+      Review &amp; Order →
+    </button>
+  </div>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your Order Bag">
+    <div class="drawer-header">
+      <h3>Your Order Bag</h3>
+      <button class="icon-close" id="closeCartBtn" type="button" aria-label="Close bag">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="order-mode-tabs" id="orderModeTabs">
+        <button class="mode-tab active" data-mode="Delivery" type="button">🛵 Delivery</button>
+        <button class="mode-tab" data-mode="Takeaway" type="button">🛍️ Takeaway</button>
+        <button class="mode-tab" data-mode="Dine-In" type="button">🍽️ Dine-In</button>
+      </div>
+
+      <div class="cart-items" id="cartItemsList"></div>
+
+      <form class="drawer-form" id="checkoutForm">
+        <div class="form-field">
+          <label for="custName">Your Name *</label>
+          <input type="text" id="custName" placeholder="Enter your name" required />
+        </div>
+        <div class="form-field">
+          <label for="custPhone">Mobile Number *</label>
+          <input type="tel" id="custPhone" placeholder="e.g. 98765 43210" required />
+        </div>
+        <div class="form-field">
+          <label for="custBranch">Select Outlet</label>
+          <select id="custBranch">
+            <option value="Juhapura / Sarkhej (TP 85 Road)">Juhapura / Sarkhej (TP 85 Road)</option>
+            <option value="Prahlad Nagar / Makarba">Prahlad Nagar / Makarba</option>
+            <option value="Maninagar">Maninagar</option>
+          </select>
+        </div>
+        <div class="form-field" id="addressFieldGroup">
+          <label for="custAddress" id="addressLabel">Delivery Address *</label>
+          <input type="text" id="custAddress" placeholder="Flat / Society / Landmark in Ahmedabad" required />
+        </div>
+        <div class="form-field">
+          <label for="custPayment">Payment Preference</label>
+          <select id="custPayment">
+            <option value="UPI / GPay">UPI / GPay</option>
+            <option value="Cash on Delivery / Counter">Cash on Delivery / Counter</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="custNotes">Cooking Instructions (Optional)</label>
+          <input type="text" id="custNotes" placeholder="Extra mayo, less spicy, extra crispy..." />
+        </div>
+      </form>
+    </div>
+
+    <div class="drawer-footer">
+      <div class="bill-row">
+        <span>Item Subtotal</span>
+        <span id="billSubtotal">₹0</span>
+      </div>
+      <div class="bill-row">
+        <span>Direct Order Savings (vs Apps)</span>
+        <span style="color: #86efac;" id="billSavings">₹0</span>
+      </div>
+      <div class="bill-total">
+        <span>Total Payable</span>
+        <span id="billTotal">₹0</span>
+      </div>
+      <button class="btn btn-whatsapp" id="placeOrderBtn" type="button" style="width: 100%; padding: 13px 20px;">
+        Send Order on WhatsApp (077658 74433)
+      </button>
+    </div>
+  </aside>
+
+  <!-- QR Menu Modal -->
+  <div class="modal-overlay" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-box" style="text-align: center;">
+      <button class="icon-close" id="closeQrModal" type="button" style="position: absolute; top: 16px; right: 16px;">✕</button>
+      <h3 id="qrModalTitle">Digital Table QR Menu</h3>
+      <p>Scan to open Lovday Cafe's live menu and order straight from your table with zero commission.</p>
+      <div class="qr-frame">
+        <img id="qrCodeImg" alt="QR Code for Lovday Cafe Digital Menu" width="178" height="178" />
+      </div>
+      <p style="font-size: 0.78rem; color: var(--text-dim); margin-bottom: 14px;" id="qrUrlLabel"></p>
+      <button class="btn btn-primary btn-sm" id="copyMenuLinkBtn" type="button">Copy Menu Link</button>
+    </div>
+  </div>
+
+  <!-- Order / Reservation Ticket Confirmation Modal -->
+  <div class="modal-overlay" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="ticketTitle">
+    <div class="modal-box">
+      <button class="icon-close" id="closeTicketModal" type="button" style="position: absolute; top: 16px; right: 16px;">✕</button>
+      <h3 id="ticketTitle">Order Ready for WhatsApp!</h3>
+      <p id="ticketSubtitle">WhatsApp has been opened with your order details. You can also copy the ticket below.</p>
+      <div class="ticket-preview" id="ticketPreviewText"></div>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <a id="ticketWaLink" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm" style="flex: 1;">
+          Open WhatsApp Again
+        </a>
+        <button id="copyTicketBtn" type="button" class="btn btn-secondary btn-sm">Copy Ticket</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
