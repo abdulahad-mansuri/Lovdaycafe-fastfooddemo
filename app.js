@@ -12,6 +12,7 @@ const MENU_ITEMS = [
     price: 250,
     mrp: 299,
     bestseller: true,
+    image: 'assets/burger-special.jpg',
     desc: 'Crispy golden-fried chicken zinger fillet with creamy mayo & signature thousand island sauce.'
   },
   {
@@ -22,6 +23,7 @@ const MENU_ITEMS = [
     price: 270,
     mrp: 320,
     bestseller: true,
+    image: 'assets/hero-cafe.jpg',
     desc: 'Crunchy zinger fillet loaded with warm cheddar cheese dressing, cheese slice & crisp lettuce.'
   },
   {
@@ -32,7 +34,19 @@ const MENU_ITEMS = [
     price: 310,
     mrp: 375,
     bestseller: true,
+    image: 'assets/burger-special.jpg',
     desc: 'Double crispy chicken patty stacked with double melted cheese, smoky chipotle & jalapenos.'
+  },
+  {
+    id: 'hot-tandoori-burger',
+    name: 'Hot Tandoori Chicken Burger',
+    category: 'burgers',
+    diet: 'nonveg',
+    price: 265,
+    mrp: 315,
+    bestseller: false,
+    image: 'assets/hero-cafe.jpg',
+    desc: 'Crispy chicken fillet glazed with smoky Ahmedabad-style tandoori mayo, crunchy onion & melted cheese.'
   },
   {
     id: 'crispy-veg-zinger',
@@ -42,6 +56,7 @@ const MENU_ITEMS = [
     price: 169,
     mrp: 210,
     bestseller: false,
+    image: 'assets/burger-special.jpg',
     desc: 'Herb-spiced crunchy veg patty, melted cheddar slice, fresh onion rings & thousand island.'
   },
   {
@@ -52,6 +67,7 @@ const MENU_ITEMS = [
     price: 199,
     mrp: 245,
     bestseller: false,
+    image: 'assets/hero-cafe.jpg',
     desc: 'Crispy panko-crusted paneer slab tossed in fiery peri-peri glaze with cool mint mayo.'
   },
   {
@@ -62,6 +78,7 @@ const MENU_ITEMS = [
     price: 176,
     mrp: 215,
     bestseller: true,
+    image: 'assets/sandwich-pizza.jpg',
     desc: 'Tender smoky grilled chicken tikka chunks, onions, capsicum & melted cheese in toasted bread.'
   },
   {
@@ -72,6 +89,7 @@ const MENU_ITEMS = [
     price: 190,
     mrp: 230,
     bestseller: false,
+    image: 'assets/sandwich-pizza.jpg',
     desc: 'Fiery shredded chicken tossed in red chilli garlic sauce with mozzarella pull.'
   },
   {
@@ -82,6 +100,7 @@ const MENU_ITEMS = [
     price: 286,
     mrp: 345,
     bestseller: true,
+    image: 'assets/sandwich-pizza.jpg',
     desc: 'Iconic triple-decker club loaded with grilled chicken, coleslaw, cheese slice & house sauces.'
   },
   {
@@ -92,6 +111,7 @@ const MENU_ITEMS = [
     price: 155,
     mrp: 190,
     bestseller: false,
+    image: 'assets/sandwich-pizza.jpg',
     desc: 'Triple-layered spiced potato, fresh veggies, green chutney & double Amul cheese.'
   },
   {
@@ -102,6 +122,7 @@ const MENU_ITEMS = [
     price: 220,
     mrp: 270,
     bestseller: true,
+    image: 'assets/popcorn-fries.jpg',
     desc: 'Bite-sized crispy chicken popcorn drenched in rich liquid cheddar & peri-peri seasoning.'
   },
   {
@@ -112,7 +133,19 @@ const MENU_ITEMS = [
     price: 160,
     mrp: 205,
     bestseller: true,
+    image: 'assets/popcorn-fries.jpg',
     desc: 'Golden crisp French fries topped with warm jalapeno cheese sauce & tangy chipotle drizzle.'
+  },
+  {
+    id: 'cheesy-garlic-bread',
+    name: 'Stuffed Cheesy Garlic Bread',
+    category: 'sides',
+    diet: 'veg',
+    price: 149,
+    mrp: 185,
+    bestseller: false,
+    image: 'assets/sandwich-pizza.jpg',
+    desc: 'Fresh baked garlic breadsticks stuffed with sweet corn, jalapenos & stretchy mozzarella.'
   },
   {
     id: 'tandoori-chicken-pizza',
@@ -122,6 +155,7 @@ const MENU_ITEMS = [
     price: 295,
     mrp: 360,
     bestseller: false,
+    image: 'assets/sandwich-pizza.jpg',
     desc: 'Fresh hand-tossed crust layered with tandoori sauce, grilled chicken, red onion & mozzarella.'
   },
   {
@@ -132,6 +166,7 @@ const MENU_ITEMS = [
     price: 210,
     mrp: 260,
     bestseller: false,
+    image: 'assets/sandwich-pizza.jpg',
     desc: 'Classic herb tomato base overflowing with stretchy mozzarella & cheddar cheese blend.'
   },
   {
@@ -142,6 +177,7 @@ const MENU_ITEMS = [
     price: 140,
     mrp: 175,
     bestseller: true,
+    image: 'assets/drinks-waffle.jpg',
     desc: 'Rich roasted espresso blended thick with vanilla ice cream & dark chocolate drizzle.'
   },
   {
@@ -152,6 +188,7 @@ const MENU_ITEMS = [
     price: 165,
     mrp: 205,
     bestseller: false,
+    image: 'assets/drinks-waffle.jpg',
     desc: 'Creamy Belgian chocolate base blended with crushed Oreo cookies & whipped cream.'
   },
   {
@@ -162,6 +199,7 @@ const MENU_ITEMS = [
     price: 190,
     mrp: 235,
     bestseller: true,
+    image: 'assets/drinks-waffle.jpg',
     desc: 'Warm crisp golden waffle drenched in melted dark chocolate, choco chips & vanilla scoop.'
   }
 ];
@@ -298,9 +336,11 @@ function renderMenu() {
     .map((item) => {
       const dietClass = item.diet === 'veg' ? 'diet-veg' : 'diet-nonveg';
       const dietLabel = item.diet === 'veg' ? 'Veg' : 'Non-Veg';
+      const saveAmount = Math.max(0, (item.mrp || item.price) - item.price);
       return `
         <article class="menu-card">
-          <div>
+          <div class="menu-card-media">
+            <img src="${item.image}" alt="${item.name}" loading="lazy" />
             <div class="menu-card-top">
               <span class="diet-tag ${dietClass}">
                 <span class="diet-square"></span>
@@ -308,15 +348,22 @@ function renderMenu() {
               </span>
               ${item.bestseller ? '<span class="bestseller-badge">★ Bestseller</span>' : ''}
             </div>
-            <h3>${item.name}</h3>
-            <p>${item.desc}</p>
           </div>
-          <div class="menu-card-bottom">
-            <div class="price-wrap">
-              <span class="price">₹${item.price}</span>
-              <span class="price-mrp">₹${item.mrp}</span>
+          <div class="menu-card-body">
+            <div>
+              <h3>${item.name}</h3>
+              <p>${item.desc}</p>
             </div>
-            ${renderActionButton(item)}
+            <div class="menu-card-bottom">
+              <div class="price-wrap">
+                <div style="display: flex; align-items: baseline; gap: 7px;">
+                  <span class="price">₹${item.price}</span>
+                  <span class="price-mrp">₹${item.mrp}</span>
+                </div>
+                ${saveAmount > 0 ? `<span class="save-pill">Save ₹${saveAmount} direct</span>` : ''}
+              </div>
+              ${renderActionButton(item)}
+            </div>
           </div>
         </article>
       `;
